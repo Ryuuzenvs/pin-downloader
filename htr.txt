@@ -1,3 +1,9 @@
 source ../venv/bin/activate
 
 python3 pin_downloader.py
+
+python3 pin-downloader/pin_downloader.py
+
+./venv/bin/python3 pin-downloader/pin_downloader.py
+
+./pin_downloader.py
